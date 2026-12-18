@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "powerkeys:item/companion_horn",
+    "layer1": "powerkeys:item/companion_horn_bands"
+  }
+}

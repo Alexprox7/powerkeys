@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" EA", " GE", "S  "],
+  "key": {
+    "E": "minecraft:fermented_spider_eye",
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:gold_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "powerkeys:discord_staff", "count": 1 }
+}

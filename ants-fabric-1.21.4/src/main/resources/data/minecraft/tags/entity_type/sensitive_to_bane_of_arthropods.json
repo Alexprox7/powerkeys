@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "powerkeys_ants:giant_ant",
+    "powerkeys_ants:tiny_ant",
+    "powerkeys_ants:worker_ant",
+    "powerkeys_ants:red_ant",
+    "powerkeys_ants:brown_ant",
+    "powerkeys_ants:soldier_ant",
+    "powerkeys_ants:queen_ant",
+    "powerkeys_ants:winged_ant"
+  ]
+}

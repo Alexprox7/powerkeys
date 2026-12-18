@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.powerkeys.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["LivingEntityAccessor", "LivingEntityMixin", "MobAccessor", "MobMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

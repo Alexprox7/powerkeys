@@ -1,0 +1,109 @@
+PASS horn recipe: goat horn + dye
+client: key true input true player true
+server sees sneaking: true, flying false
+horn after binding: Horn of Fido {minecraft:custom_data=>{pk_horn_companion:"87712976-b57f-467a-a603-b8c437793611"}, minecraft:enchantment_glint_override=>true, minecraft:item_name=>translation{key='item.powerkeys.companion_horn.bound', args=[literal{Fido}[style={hoverEvent=TypedHoverEvent[action=<action show_entity>, value=net.minecraft.network.chat.HoverEvent$EntityTooltipInfo@9351d7f6],insertion=87712976-b57f-467a-a603-b8c437793611}]]}, minecraft:lore=>ItemLore[lines=[translation{key='item.powerkeys.companion_horn.lore', args=[literal{Fido}[style={hoverEvent=TypedHoverEvent[action=<action show_entity>, value=net.minecraft.network.chat.HoverEvent$EntityTooltipInfo@9351d7f6],insertion=87712976-b57f-467a-a603-b8c437793611}]]}], styledLines=[translation{key='item.powerkeys.companion_horn.lore', args=[literal{Fido}[style={hoverEvent=TypedHoverEvent[action=<action show_entity>, value=net.minecraft.network.chat.HoverEvent$EntityTooltipInfo@9351d7f6],insertion=87712976-b57f-467a-a603-b8c437793611}]]}[style={color=dark_purple,italic}]]]}
+state: player (30.5, 120.0, 12.5) vehicle null sneaking false wolf (34.5, 120.0, 12.5) tags [pk_companion, pk_owner:6f7d35ad-9152-3823-9277-b683a91158a3, pk_stay, pk_home:30,120,18,minecraft:overworld]
+client hit: ENTITY
+PASS sneak + horn on a companion: the horn binds, glints and shows its name
+companion distance after the call: 0.0
+PASS horn used anywhere: the bound companion comes to you
+companion after pointing the horn at it: (30.5, 120.0, 18.5)
+PASS horn pointed at its companion: it goes home
+PASS player rides the giant ant
+PASS first person: the crosshair passes through your own ant
+PASS the rider's own blows do not hurt the ant
+PASS Z: low pose on
+PASS low pose: rider lies flat
+PASS low pose: hitbox 0.7 high
+PASS Z again: stands up
+PASS forward alone never breaks blocks
+PASS X + forward in low pose digs the ore ahead
+chest after digging: iron ingots 2, cobblestone 3, ant x 4,87
+PASS iron ore comes out smelted as ingots, into the ant's chest
+PASS the ant tunnels forward
+PASS low pose digs 1x1 only
+PASS no standing up inside a 1-high tunnel
+PASS Steel Mandibles equipped
+PASS Steel Mandibles standing: X digs a 3x3 face
+right-click digging straight down: ant y 107.2784137941685
+PASS holding right-click on a block digs it, in any direction (here straight down)
+PASS no jumping: it steps up one block and climbs the rest
+cling: y 121.75999999999999 after letting go 121.97999999999999
+PASS letting go of forward: it clings to the wall, no tiring
+climb: y 120.0 -> 126.346755548548
+PASS forward into a wall climbs it
+PASS climbing leaves the wall intact
+PASS V: sugar gives the boost
+PASS formic acid: a bite withers
+PASS G: the ant grabs the chest
+PASS both halves of the double chest are lifted
+PASS nothing spilled
+PASS G again: puts it down
+placed chests 2, diamonds 7, emeralds 5
+PASS double chest set down whole, contents intact
+PASS G: the ant picks up a cow
+PASS the cow comes back alive, name kept
+PASS players can never be grabbed
+PASS H with no den: nothing happens (just a hint)
+home (22.5, 120.0, 0.5) away (39.61150113611597, 120.0, 14.575952710596704)
+PASS rode away from the den
+after going home: (21.716321076709978, 120.0, 0.03227932708930449)
+PASS H: the ant walks back to the den by itself, rider aboard
+PASS B: five ants come up out of the ground first (bridge not ready yet)
+PASS they walk over and lie across the five-block gap
+PASS B again on the same spot: no second bridge (5 ants)
+PASS the ant crosses the bridge without falling
+PASS after 20 s the bridge melts away (no barriers, no ants left)
+caravan distances 1.9277367538213532, 6.010448803943587
+PASS tamed standing ants follow their owner
+after moving away: following 11.187954726449943, sitting 20.866210308177607
+PASS the standing ant follows, the sitting one stays behind
+after climbing into the roof: ceiling true y 124.0
+PASS wall then roof: the ant goes onto the ceiling
+rider yaw after going onto the ceiling: 90.0
+PASS onto the ceiling it turns round: forward leads back the way you came
+on the ceiling: (-19.013944530102837, 124.0, -17.5) rider pose SWIMMING
+PASS walks upside down along the ceiling
+PASS the camera rolls upside down
+PASS no tiring: it stays on the ceiling
+after the roof ended: (-26.999633856891524, 126.0, -17.5)
+PASS where the roof ends it swings onto the side face and climbs on top (like a mushroom cap)
+PASS the camera turns back upright
+PASS the winged ant does not dig
+PASS double tap jump: it takes off (hovering flight)
+hover climb: 120.0 -> 127.35544878112063
+PASS holding jump it rises
+PASS let go of everything: it hovers in place
+sprint sink: 128.09396225458005 -> 126.12978248493532
+PASS holding sprint it sinks (like a happy ghast)
+hover forward: (28.97600898372089, 127.89678408383324, -13.5) -> (34.679380344104395, 128.62874211729653, -13.5)
+PASS forward flies where you look
+PASS double tap again: it glides like with elytra
+glide: (36.71133420402137, 144.54516408478472, -13.5) -> (52.54067387431047, 138.707354781207, -13.5)
+PASS gliding from a standstill: it sinks and picks up speed
+glide speed before sugar 0.4818472998012469, after 1.6610564375580075
+PASS sugar while gliding works like a rocket
+landed at (388.1202226660915, -60.0, -13.5) health 40.0
+PASS on landing it walks again, no fall damage
+PASS all six wild kinds spawn (6)
+PASS tiny ant bite poisons
+PASS red ants hunt illagers
+PASS red and brown ants leave each other alone
+nest: queen 1, soldiers 2, workers 3, chests 1, shaft open 1
+PASS nest generated: shaft, chamber, chest, queen, 2 soldiers, 3 workers
+zombie in diamond armour after one queen bite: 12.0 / 20
+PASS the queen's bite ignores armour
+PASS soldiers alive: the queen refuses
+PASS a wild queen cannot be ridden
+PASS 8 sugar + 4 honey: the queen is conquered
+food after 5 s by the queen: 8; queen at (77.51953374656334, 110.0, 0.831695099381237) tamed true player at (76.5, 110.0, 2.5) dist 1.955170146511567 alive true
+PASS standing by your queen feeds you
+PASS sneak + empty hand on your queen: she gives her eggs (2)
+PASS your queen takes a saddle and you can ride her
+PASS her powers too: Z puts her in the low pose
+PASS a giant ant egg hatches a baby already tamed
+workers: [76,5,110,0,1,4 hand=0 minecraft:air nest=BlockPos{x=78, y=110, z=0} target=null, 75,6,110,0,-1,4 hand=0 minecraft:air nest=BlockPos{x=78, y=110, z=0} target=null, 76,3,110,0,-0,2 hand=0 minecraft:air nest=BlockPos{x=78, y=110, z=0} target=null] items [1 minecraft:golden_apple@BlockPos{x=71, y=110, z=0}]
+PASS a worker carries a dropped item into the chamber chest
+PASS grabbed a barrel before saving
+PASS carried barrel survives saving and reloading the world
+ALL CHECKS PASSED

@@ -1,0 +1,59 @@
+plugins {
+    id 'fabric-loom' version '1.11.8'
+}
+
+// PowerKeys Ants: a separate mod that requires PowerKeys at runtime (no compile-time dependency on its code).
+version = "${project.mod_version}+mc${project.minecraft_version}-fabric"
+group = 'dev.powerkeys.ants'
+base { archivesName = 'powerkeys-ants' }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    // dev client only (gradle runClient): PowerKeys from dist, never bundled
+    modLocalRuntime files("../dist/powerkeys-1.0.0+mc1.21.4-fabric.jar")
+    // automated in-game test only (gradle runClientGameTest), never bundled
+    modCompileOnly "net.fabricmc.fabric-api:fabric-client-gametest-api-v1:4.1.1+6816ccd404"
+    modLocalRuntime "net.fabricmc.fabric-api:fabric-client-gametest-api-v1:4.1.1+6816ccd404"
+    // gradle runClientGameTest -Pcompat: PowerKeys with Icy's Better Horses and Mutant Monsters, read from the modpack
+    if (project.hasProperty('compat')) {
+        def pack = System.getenv('APPDATA') + '/PrismLauncher/instances/Vanilla Perfected 1.0.0/minecraft/mods/'
+        ['icys-better-horses-unofficial-2.1.8+unofficial.1-fab-1.21.4.jar', 'geckolib-fabric-1.21.4-4.8.5.jar',
+         'modonomicon-1.21.4-fabric-1.116.2.jar', 'MutantMonsters-v21.4.2-1.21.4-Fabric.jar',
+         'PuzzlesLib-v21.4.13-1.21.4-Fabric.jar', 'ForgeConfigAPIPort-v21.4.2-1.21.4-Fabric.jar'].each { modLocalRuntime files(pack + it) }
+        // their nested libraries (night-config, commonmark, fiber), unpacked into compat-libs: loom does not load jar-in-jar from files()
+        fileTree('compat-libs').include('*.jar').each { localRuntime files(it) }
+    }
+}
+
+sourceSets {
+    gametest {
+        compileClasspath += main.compileClasspath + main.output
+        runtimeClasspath += main.runtimeClasspath + main.output
+    }
+}
+
+loom {
+    runs {
+        clientGameTest {
+            client()
+            name = "Client Game Test"
+            source sourceSets.gametest
+            vmArg "-Dfabric.client.gametest"
+            if (project.hasProperty('compat')) vmArg "-Dpk.compat=true"
+            runDir project.hasProperty('compat') ? "run-gametest-compat" : "run-gametest"
+        }
+    }
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand 'version': project.version }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+tasks.withType(JavaCompile).configureEach { it.options.release = 21; it.options.encoding = 'UTF-8' }

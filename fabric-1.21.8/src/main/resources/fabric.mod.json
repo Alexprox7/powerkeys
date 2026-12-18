@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "powerkeys",
+  "version": "${version}",
+  "name": "PowerKeys",
+  "description": "Powers, a generic projectile launcher, mind control and riding of any mob, all on rebindable keys. Inspired by the datapacks Minecraft Powers, Arrow Launcher, Ride Any Mob (TheMobo), Konek's Tameable Mobs (Konek) and SVM Powers.",
+  "icon": "assets/powerkeys/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.powerkeys.fabric.PowerKeysFabric"],
+    "client": ["dev.powerkeys.fabric.PowerKeysFabricClient"]
+  },
+  "mixins": ["powerkeys.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.6 <1.21.9",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

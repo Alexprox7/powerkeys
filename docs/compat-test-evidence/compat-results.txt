@@ -1,0 +1,54 @@
+PASS an Icy's Better Horses breed (arabian) is summoned
+PASS Universal Saddle on an Icy horse: you are in the saddle at once
+horse: tamed true bond 100 owner true
+PASS it is tamed and its bond is full (all hearts: breed abilities unlocked)
+PASS the rider holds the reins (Icy's keys need this: gears, rear, charge, free look)
+horse walked east: (3.5, 120.0, 0.5) -> (46.10035761440541, 120.0, 0.5)
+PASS W: the horse goes where you look
+horse after turning south: (47.20676357897098, 120.0, 1.4622958559419075) -> (47.40223133260235, 120.0, 33.54095180394277)
+PASS turning the view steers the horse
+zombie health after the kick: 20.0 -> 13.8992, horse-zombie distance 2.5833433
+PASS empty-hand right-click: the horse kicks the looked-at mob
+PASS mutant_zombie: the Universal Saddle mounts it
+mutant_zombie size 1.8x3.2, see-through in first person: true
+PASS mutant_zombie: big, so see-through for its rider in first person
+mutant_zombie after right-click 1: running SlamGroundGoal MutantMeleeAttackGoal 
+mutant_zombie: target health 100.0 -> 92.0, rider 20.0 -> 20.0
+PASS mutant_zombie: right-click on a close target uses its own attack
+PASS mutant_zombie: its attacks do not hurt its rider
+PASS mutant_zombie: the rider is still on board
+PASS mutant_skeleton: the Universal Saddle mounts it
+mutant_skeleton size 1.2x3.6, see-through in first person: true
+PASS mutant_skeleton: big, so see-through for its rider in first person
+mutant_skeleton after right-click 1: running ShootGoal MutantMeleeAttackGoal 
+mutant_skeleton: target health 100.0 -> 93.0, rider 20.0 -> 20.0
+PASS mutant_skeleton: right-click on a distant target uses its own attack
+PASS mutant_skeleton: its attacks do not hurt its rider
+PASS mutant_skeleton: the rider is still on board
+PASS mutant_enderman: the Universal Saddle mounts it
+mutant_enderman size 1.2x4.2, see-through in first person: true
+PASS mutant_enderman: big, so see-through for its rider in first person
+mutant_enderman after right-click 1: running MeleeGoal MutantMeleeAttackGoal 
+mutant_enderman after right-click 2: running TeleSmashGoal MutantMeleeAttackGoal 
+mutant_enderman: target health 100.0 -> 94.0, rider 20.0 -> 20.0
+PASS mutant_enderman: right-click on a close target uses its own attack
+PASS mutant_enderman: its attacks do not hurt its rider
+PASS mutant_enderman: the rider is still on board
+PASS mutant_creeper: the Universal Saddle mounts it
+mutant_creeper size 1.99x2.8, see-through in first person: true
+PASS mutant_creeper: big, so see-through for its rider in first person
+mutant_creeper after right-click 1: running MutantMeleeAttackGoal 
+mutant_creeper after right-click 2: running MutantMeleeAttackGoal 
+mutant_creeper after right-click 3: running MutantMeleeAttackGoal 
+mutant_creeper: target health 100.0 -> 85.75416, rider 20.0 -> 20.0
+PASS mutant_creeper: right-click on a distant target uses its own attack
+PASS mutant_creeper: its attacks do not hurt its rider
+PASS mutant_creeper: the rider is still on board
+PASS mutant_snow_golem: the Universal Saddle mounts it
+mutant_snow_golem size 1.15x2.3, see-through in first person: false
+mutant_snow_golem after right-click 1: running RangedAttackGoal ThrowIceGoal 
+mutant_snow_golem: target health 100.0 -> 94.0, rider 20.0 -> 20.0
+PASS mutant_snow_golem: right-click on a distant target uses its own attack
+PASS mutant_snow_golem: its attacks do not hurt its rider
+PASS mutant_snow_golem: the rider is still on board
+ALL CHECKS PASSED

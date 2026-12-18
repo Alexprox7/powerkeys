@@ -1,0 +1,15 @@
+build/
+.gradle/
+run/
+run-*/
+out/
+.idea/
+*.iml
+*.log
+*.class
+*.jar
+!gradle-wrapper.jar
+classpath.txt
+.mcport-backup/
+_source_datapacks/
+dist/

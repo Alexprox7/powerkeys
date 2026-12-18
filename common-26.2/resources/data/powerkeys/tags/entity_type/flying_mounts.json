@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:phantom", "minecraft:ghast", "minecraft:bee", "minecraft:bat", "minecraft:allay",
+    "minecraft:blaze", "minecraft:parrot", "minecraft:vex", "minecraft:wither"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GLG", "EAE", "GLG"],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "L": "minecraft:lapis_lazuli",
+    "E": "minecraft:emerald",
+    "A": "minecraft:golden_apple"
+  },
+  "result": { "id": "powerkeys:loyalty_totem", "count": 1 }
+}

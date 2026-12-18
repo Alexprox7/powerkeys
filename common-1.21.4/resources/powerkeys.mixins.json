@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.powerkeys.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["EntityMixin", "EnderDragonMixin", "HorseAccessor", "LivingEntityAccessor", "LivingEntityMixin", "MobAccessor", "MobMixin", "WardenMixin"],
+  "client": ["client.EntityFadeMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

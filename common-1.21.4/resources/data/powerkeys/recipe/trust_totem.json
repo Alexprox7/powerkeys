@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GAG", "ESE", "GAG"],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:emerald",
+    "S": "minecraft:golden_apple"
+  },
+  "result": { "id": "powerkeys:trust_totem", "count": 1 }
+}

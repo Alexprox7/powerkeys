@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dolphin", "minecraft:squid", "minecraft:glow_squid", "minecraft:guardian", "minecraft:elder_guardian",
+    "minecraft:turtle", "minecraft:axolotl", "minecraft:cod", "minecraft:salmon", "minecraft:pufferfish",
+    "minecraft:tropical_fish", "minecraft:drowned", "minecraft:tadpole"
+  ]
+}

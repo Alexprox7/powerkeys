@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:phantom", "minecraft:ghast", "minecraft:bee", "minecraft:bat", "minecraft:allay",
+    "minecraft:blaze", "minecraft:parrot", "minecraft:vex", "minecraft:wither", "minecraft:ender_dragon",
+    {"id": "mowziesmobs:naga", "required": false}, {"id": "mowziesmobs:lantern", "required": false}
+  ]
+}

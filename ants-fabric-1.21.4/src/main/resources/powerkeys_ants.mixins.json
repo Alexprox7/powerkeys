@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.powerkeys.ants.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EquippableMixin",
+    "PlayerPoseMixin",
+    "SpawnPlacementsInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "CameraRollMixin",
+    "UpsideDownMixin",
+    "MouseFlipMixin"
+  ]
+}

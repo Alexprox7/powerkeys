@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "powerkeys_ants",
+  "version": "${version}",
+  "name": "PowerKeys Ants",
+  "description": "Rideable giant ants and their colonies, inspired by the Bedrock add-on ANTS! (mno). New models and textures. Requires PowerKeys.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.powerkeys.ants.AntsMod"
+    ],
+    "client": [
+      "dev.powerkeys.ants.client.AntsClient"
+    ]
+  },
+  "mixins": [
+    "powerkeys_ants.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*",
+    "powerkeys": "*",
+    "java": ">=21"
+  },
+  "icon": "assets/powerkeys_ants/icon.png"
+}

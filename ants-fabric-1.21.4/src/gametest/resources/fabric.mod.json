@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "powerkeys_ants_test",
+  "version": "1.0.0",
+  "name": "PowerKeys Ants - automated test (dev only)",
+  "environment": "client",
+  "entrypoints": { "fabric-client-gametest": ["dev.powerkeys.ants.test.AntsClientGameTest", "dev.powerkeys.ants.test.CompatClientGameTest"] },
+  "depends": { "fabric-client-gametest-api-v1": "*", "powerkeys_ants": "*" }
+}

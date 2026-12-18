@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "companion_horn",
+  "ingredients": [
+    "minecraft:goat_horn",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "powerkeys:companion_horn",
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": 1908001
+    }
+  }
+}

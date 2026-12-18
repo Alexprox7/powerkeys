@@ -1,0 +1,44 @@
+plugins {
+    id 'fabric-loom' version '1.11.8'
+}
+
+version = "${project.mod_version}+mc${project.minecraft_version}-fabric"
+group = 'dev.powerkeys'
+base { archivesName = 'powerkeys' }
+
+sourceSets.main {
+    java.srcDirs += '../common-1.21.4/java'
+    resources.srcDirs += '../common-1.21.4/resources'
+}
+
+
+repositories {
+    maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    // Optional Mowzie's Mobs integration (dev.powerkeys.fabric.compat), loaded only when that mod is installed.
+    // Compile-only: nothing of Mowzie's is bundled. GeckoLib and Porting Lib are needed for its class hierarchy.
+    def mowzie = '../../mowzies-mobs-1.21.4/port/build/libs'
+    modCompileOnly files("$mowzie/MowziesMobs-Unofficial-1.21.4-1.0.0+1.21.4.jar")
+    modCompileOnly files('../../mowzies-mobs-1.21.4/port/portinglib/build/libs/porting_lib-3.1.0+1.21.4-mowzie.jar')
+    modCompileOnly("software.bernie.geckolib:geckolib-fabric-1.21.4:4.8.5") { transitive = false }
+    // Optional Icy's Better Horses integration (compat.IcyHorseMounts): compile-only, nothing bundled.
+    modCompileOnly files('../../icys-better-horses-1.21.4/port/build/libs/icys-better-horses-unofficial-2.1.8+unofficial.1-fab-1.21.4.jar')
+    // Mutant Monsters (compat.MutantMounts) needs nothing at compile time: its goals are found by class name.
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand 'version': project.version }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { it.options.release = 21; it.options.encoding = 'UTF-8' }
