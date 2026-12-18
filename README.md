@@ -64,5 +64,5 @@ Idee riprese dai datapack Minecraft Powers, Arrow Launcher, Ride Any Mob (TheMob
 CC BY-NC-SA 3.0) e SVM Powers (LordGacie). Il codice è nuovo e nessun file dei datapack è incluso. PowerKeys Ants è
 ispirata all'add-on Bedrock "ANTS!", con modelli e texture nuovi.
 
-**Nessuna licenza è stata ancora scelta**: il codice si può leggere, ma senza un permesso dell'autore non si può
-riutilizzare o ridistribuire.
+Licenza **MIT** ([LICENSE](LICENSE)): puoi usare, modificare e ridistribuire il progetto, mantenendo l'avviso di copyright.
+Le mod con cui PowerKeys si integra restano sotto le licenze dei loro autori.

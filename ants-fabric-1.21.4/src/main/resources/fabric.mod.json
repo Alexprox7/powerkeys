@@ -4,6 +4,7 @@
   "version": "${version}",
   "name": "PowerKeys Ants",
   "description": "Rideable giant ants and their colonies, inspired by the Bedrock add-on ANTS! (mno). New models and textures. Requires PowerKeys.",
+  "license": "MIT",
   "environment": "*",
   "entrypoints": {
     "main": [
