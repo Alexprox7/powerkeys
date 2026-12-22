@@ -10,7 +10,7 @@ con il suo tasto e senza mana.
 **PowerKeys Ants**: formiche giganti da cavalcare che scalano i muri, camminano sul soffitto e scavano; formiche alate;
 formicai con la loro regina. È una mod separata che richiede PowerKeys.
 
-📖 **[Guida PowerKeys](GUIDA.md)** · 🐜 **[Guida PowerKeys Ants](GUIDA_ANTS.md)**
+📖 **[Guida PowerKeys](GUIDA.md)** · [Jar da scaricare](../../releases) · 🐜 **[Guida PowerKeys Ants](GUIDA_ANTS.md)**
 
 ## Requisiti
 
